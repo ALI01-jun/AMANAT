@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #333;
+    line-height: 1.5;
+    position: relative;
+}
+
+.first-page {
+    position: relative; 
+    z-index: 1;
+    background-color: #00072C;
+}
+
+.first-page img {
+    z-index: -1;
+    display: block;
+    height: auto;
+}
+
+.first-page::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    pointer-events: none;
+}
+
+/* ---HEADER--- */
+header {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2; /* Выше, чем first-page */
+    color: white;
+    padding: 20px 0;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.logo {
+    font-family: "Jersey 25", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    letter-spacing: 2px;
+}
+
+.search-bar {
+    flex: 1;
+    max-width: 600px;
+    margin: 0 40px;
+}
+
+.search-bar input {
+    width: 110%;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 50px;
+    background: #FADFE6;
+    color: #333;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Анимация для кнопки "Войти" */
+.login-btn {
+    background: #FADFE6;
+    color: #333;
+    padding: 10px 28px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform 0.4s cubic-bezier(0.34, 1.2, 0.64, 1),
+                box-shadow 0.3s ease;
+}
+
+.login-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px 5px rgba(165, 10, 103, 0.496);
+}
+
+.login-btn:active {
+    transform: scale(0.97);
+}
+
+nav {
+    display: flex;
+    justify-content: center; /* по горизонтали */
+    align-items: center;     /* по вертикали */
+    margin: 0px 0 0 120px;
+    display: flex;
+    gap: 80px;
+    font-size: 16px;
+}
+
+/* Анимация для навигации */
+nav a {
+    color: white;
+    font-size: 17px;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    display: inline-block;
+    transition: all 0.4s cubic-bezier(0.34, 1.2, 0.64, 1);
+}
+
+/* Эффект при наведении */
+nav a:hover {
+    transform: scale(1.1);
+    color: #eed0d5;
+    text-shadow: 0 15px 25px rgba(209, 8, 88, 0.737);
+}
+
+/* Эффект при нажатии (активном состоянии) */
+nav a:active {
+    transform: scale(0.95);
+    color: #FADFE6;
+}
+
+/* Дополнительно: для активной страницы (можно добавить класс active в HTML) */
+nav a.active {
+    color: #FFB6C1;
+    border-bottom: 2px solid #FFB6C1;
+    padding-bottom: 5px;
+}
+
+.quote{
+    font-family: "Montserrat", sans-serif;
+    font-size: 19px;
+    position: absolute;
+    width: 500px;
+    z-index: 2;
+    top: 34%;
+    right: 15%;
+    color: aliceblue;
+}
+
+.recommendations{
+  background-color: #FADFE6;
+}
+
+ul{
+  display: flex;
+  align-items: center;     /* по вертикали */
+  padding: 0 80px;
+  display: flex;
+  gap: 40px;
+  font-size: 18px;
+  
+}
+
+ul a{
+  color: black;
+  text-decoration: none;
+}
+
+h2{
+  margin: 0 150px 0 0px;
+  font-size: 50px;
+}
+
+  /* ------------------слайдер---------- */
+
+.sl-1, .sl-2, .sl-3{
+    width: 263px;
+    height: 392px;
+    background-color: blue;
+    
+}
+
+.slaider-foto, .slaider-txt{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 50px;
+    
+}
+
+.sl-desc1, .sl-desc2, .sl-desc3{
+    width: 263px;
+    height: 131px;
+    background-color: #FADFE6;
+    margin-bottom: 50px;
+    padding: 5px 0 0 15px;
+    border-radius: 25px;
+    
+}
+
+/* Исправленные стили для слайдера */
+.slaider {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 60px;
+    overflow: hidden;
+}
+
+.slider-container {
+    overflow: hidden;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.slaider-foto {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 100px;
+    margin-top: 30px;
+}
+
+.slaider-txt {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 100px;
+}
+
+/* Исправленные размеры карточек */
+.sl-1, .sl-2, .sl-3 {
+    flex-shrink: 0;
+    width: 263px;
+    height: 392px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.sl-1 img, .sl-2 img, .sl-3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.sl-desc1, .sl-desc2 {
+    flex-shrink: 0;
+    width: 263px;
+    min-height: 131px;
+    background-color: #FADFE6;
+    border-radius: 25px;
+    padding: 15px;
+    margin-bottom: 50px;
+}
+
+.sl-desc1 h3, .sl-desc2 h3 {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.sl-desc1 h4, .sl-desc2 h4 {
+    color: #000;
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.sl-desc1 p, .sl-desc2 p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Кнопки навигации */
+.slider-btn {
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+    background: #00072C;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.slider-btn:hover:not(:disabled) {
+    background: #FFB6C1;
+    color: #00072C;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.slider-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}
+
+.buy-btn {
+    background: #00072C;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    margin-top: 8px;
+    transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+    background: #FADFE6;
+    color: #00072C;
+}
+
+/* Стили для активного фильтра */
+.rec-head ul a {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    padding-bottom: 5px;
+}
+
+.rec-head ul a:hover {
+    color: #FF6B8A !important;
+}
+
+/* Заглушка для отсутствующих изображений */
+.slider-item img {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Анимация загрузки */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #FF6B8A;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* ----popular-author------ */
+
+.photo{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+    color: #fff5f8;
+    font-size: 25px;
+    padding: 80px 0 0 0;
+}
+
+/* Альтернативный вариант - рамка на картинке */
+.photo img {
+    /* width: 150px;
+    height: 150px; */
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    /* Рамка на картинке */
+    border: 7px solid #FADFE6;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo > div:hover img {
+    transform: translateY(-20px);
+    border-color: #FFB6C1;
+    box-shadow: 0 15px 25px rgba(165, 10, 103, 0.3);
+}
+
+.popular-author h1{
+    text-align: center;
+    color: #FADFE6;
+    font-size: 50px;
+    padding: 40px 0 60px 0;
+}
+
+.popular-author{
+    background-color: #00072C;
+    height: 730px;
+}
+
+/* ----FOOTER--- */
+
+footer{
+    background-color: #FADFE6;
+    display: flex;
+    justify-content: center;
+    gap: 320px;
+    padding: 70px 0 10px 0;
+}

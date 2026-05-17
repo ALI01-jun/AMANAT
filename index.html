@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>AMANAT — Книжный магазин</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+      <div class="top-bar">
+      <div class="logo">AMANAT</div>
+      <div class="search-bar">
+        <input type="text" placeholder="Поиск книг...">
+      </div>
+      <button class="login-btn" onclick="window.location.href='login.html'">Войти</button>
+    </div>
+
+    <nav>
+      <a href="#">Главная</a>
+      <a href="certificate.html">Сертификаты</a>
+      <!-- <a href="#">Избранное</a> -->
+      <a href="cart.html">Корзина</a>
+    </nav>
+  </header>
+  <section class="first-page">
+    <img src="img/booksamanat.png" alt="">
+    <div class="quote">
+      <h1>Выбери свою мудрость на книжной полке</h1>
+      <p>Открой для себя колорит кавказской прозы
+        и поэзии: горячие сердца, острые сюжеты и мудрость,
+        передаваемую из поколения в поколение</p>
+    </div>
+  </section>
+
+  <section class="recommendations">
+    <div class="rec-head">
+     <ul>
+        <h2>Новинки</h2>
+        <a href="#" data-category="Все">Все</a>
+        <a href="#" data-category="roman">Романы</a>
+        <a href="#" data-category="detective">Детективы</a>
+        <a href="#" data-category="proza">Проза</a>
+        <a href="#" data-category="thriller">Триллер</a>
+        <a href="#" data-category="kids">Детские</a>
+     </ul>
+    </div>
+
+    <section class="slaider">
+      <button class="slider-btn prev-btn" aria-label="Предыдущие книги">❮</button>
+        <div class="slider-container">
+          <div class="slaider-foto">
+            <div class="sl-1">
+              <img src="img\gum_psori_kone.png" alt="Гум псори къонэ">
+            </div>
+            <div class="sl-2">
+              <img src="img\ali_i_nino.png" alt="Али и Нино">
+            </div>
+            <div class="sl-3">
+              <img src="img\moskvichi_i_cherkesi.png" alt="Москвичи и черкесы">
+            </div>
+          </div>
+
+          <div class="slaider-txt">
+            <div class="sl-desc1">
+              <h3>900 p</h3>
+              <h4>Гум псори къонэ</h4>
+              <p>Шэджыхьэщ1э Хьэмышэ</p>
+            </div>
+            <div class="sl-desc2">
+              <h3>369 p</h3>
+              <h4>Али и Нино</h4>
+              <p>Курбан Саид</p>
+            </div>
+            <div class="sl-desc2">
+              <h3>440 p</h3>
+              <h4>Москвичи и черкесы</h4>
+              <p>Е. Хамар-Дабанов</p>
+            </div>
+          </div>
+        </div>
+      <button class="slider-btn next-btn" aria-label="Следующие книги">❯</button>
+    </section>
+  </section>
+
+  <section class="popular-author">
+    <h1>Популярные авторы</h1>
+    <div class="photo">
+      <div>
+        <img src="img\king.png" alt="" srcset="">
+        <p>Стивен Кинг</p>
+      </div>
+      <div>
+        <img src="img\kristi.png" alt="" srcset="">
+        <p>Агата Кристи </p>
+      </div>
+      <div>
+        <img src="img\gamzatov.png" alt="" srcset="">
+        <p>Расул Гамзатов</p>
+      </div>
+      <div>
+        <img src="img\dostoevskiy.png" alt="" srcset="">
+        <p>Фёдор Достоевский</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <footer>
+    <div>
+      <h1>О компании</h1>
+      <p>Информация о продавце</p>
+      <p>Политика конфиденциальности</p>
+      <p>Как связаться с нами</p>
+    </div>
+
+    <div>
+      <h1>Доставка и оплата</h1>
+      <a>Пункты выдачи заказов и курьерские службы</a>
+      <a>Способы оплаты</a>
+    </div>
+
+    <div>
+      <a>8 (960)154-55-30</a>
+    </div>
+
+    
+  </footer>
+
+  <script src="js\main.js"></script>
+
+</body>
+
+
+  
+     

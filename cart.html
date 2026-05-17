@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — AMANAT Книжный магазин</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <main class="cart-main">
+        <div class="cart-container">
+            <h1 class="cart-title">Моя корзина</h1>
+            
+            <div class="cart-content">
+                <!-- Список товаров -->
+                <div class="cart-items">
+                    <div class="cart-header">
+                        <span>Товар</span>
+                        <span>Цена</span>
+                        <span>Количество</span>
+                        <span>Сумма</span>
+                        <span></span>
+                    </div>
+                    
+                    <div id="cart-items-list" class="cart-items-list">
+                        <!-- Товары будут добавлены через JS -->
+                        <div class="cart-empty">
+                            <div class="empty-cart-icon"></div>
+                            <h3>Корзина пуста</h3>
+                            <p>Добавьте книги из каталога, чтобы оформить заказ</p>
+                            <button class="continue-shopping" onclick="window.location.href='index.html'">Перейти к покупкам</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Итого -->
+                <div class="cart-summary">
+                    <h2>Итого</h2>
+                    <div class="summary-row">
+                        <span>Товары (0)</span>
+                        <span id="total-count">0 шт.</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Скидка</span>
+                        <span id="discount">0 ₽</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>К оплате</span>
+                        <span id="total-price">0 ₽</span>
+                    </div>
+                    <div class="promo-code">
+                        <input type="text" placeholder="Промокод" id="promo-input">
+                        <button id="apply-promo">Применить</button>
+                    </div>
+                    <button class="checkout-btn" id="checkout-btn">Оформить заказ</button>
+                    <p class="delivery-info">Бесплатная доставка от 2000 ₽</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div>
+            <h1>О компании</h1>
+            <p>Информация о продавце</p>
+            <p>Политика конфиденциальности</p>
+            <p>Как связаться с нами</p>
+        </div>
+        <div>
+            <h1>Доставка и оплата</h1>
+            <p>Пункты выдачи заказов и курьерские службы</p>
+            <p>Способы оплаты</p>
+        </div>
+        <div>
+            <p>8 (960)154-55-30</p>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>
